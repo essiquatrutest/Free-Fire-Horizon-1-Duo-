@@ -1,0 +1,32 @@
+📸 INSTRUÇÕES PARA SUBSTITUIÇÃO DE IMAGENS
+===========================================
+
+Por favor, substitua os seguintes arquivos por imagens REAIS do Free Fire:
+
+1. hero-background.jpg
+   - Tamanho recomendado: 1920x1080px
+   - Descrição: Imagem épica de Free Fire para o banner principal
+   - Pode ser: cena de batalha, personagens, mapa do jogo
+
+2. tournament-action-1.jpg
+   - Tamanho recomendado: 800x450px
+   - Descrição: Imagem de ação do torneio ou gameplay
+   - Pode ser: screenshot de partida, jogadores competindo
+
+3. tournament-action-2.jpg
+   - Tamanho recomendado: 800x450px
+   - Descrição: Segunda imagem de ação do torneio
+   - Pode ser: diferentes cenários de jogo, equipes
+
+4. prize-banner.jpg
+   - Tamanho recomendado: 1200x400px
+   - Descrição: Banner de premiação ou troféus
+   - Pode ser: prêmios, troféus, celebração
+
+IMPORTANTE:
+- Use imagens de alta qualidade (JPG ou PNG)
+- Mantenha os mesmos nomes dos arquivos
+- Certifique-se de que as imagens estejam na pasta /images/
+- Formatos aceitos: .jpg, .jpeg, .png, .webp
+
+Após substituir, o site ficará completamente funcional!

@@ -3,105 +3,298 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <title>🏆 Free Fire Horizon 1°</title>
-    
-    <link rel="stylesheet" href="style.css"> 
-
+    <title>Free Fire Horizon 1° | Campeonato Oficial</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">HORIZON</span>
+                <span class="logo-accent">BLACKBIRD</span>
+            </div>
+            <div class="nav-links">
+                <a href="#detalhes" class="nav-link">Detalhes</a>
+                <a href="#premiacao" class="nav-link">Premiação</a>
+                <a href="#regras" class="nav-link">Regras</a>
+                <button id="btn-inscricao-nav" class="btn-primary">Inscrever-se</button>
+            </div>
+        </div>
+    </nav>
 
-    <header class="header">
-        <h1>🏆 CAMPEONATO OFICIAL DE FREE FIRE 🏆</h1>
-        <p>Organização: Horizon Blackbird | Edição: Horizon 1°</p>
-    </header>
-
-    <section id="cta" class="cta-section">
-        <p>Modalidade: Duo | Início: 15/10 às 20:40</p>
-        <button id="btn-inscricao">INSCREVA-SE AGORA!</button>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <!-- SUBSTITUA ESTA URL POR UMA IMAGEM REAL DO FREE FIRE -->
+            <img src="images/hero-background.jpg" alt="Free Fire Tournament" class="hero-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-text">🏆 Campeonato Oficial</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-main">FREE FIRE</span>
+                <span class="title-sub">HORIZON 1°</span>
+            </h1>
+            <p class="hero-description">
+                Prepare-se para a batalha mais épica organizada pela Horizon Blackbird
+            </p>
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <div class="stat-icon">📅</div>
+                    <div class="stat-info">
+                        <span class="stat-label">Data</span>
+                        <span class="stat-value">15 de Outubro</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">⏰</div>
+                    <div class="stat-info">
+                        <span class="stat-label">Horário</span>
+                        <span class="stat-value">20:40 BRT</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">👥</div>
+                    <div class="stat-info">
+                        <span class="stat-label">Modo</span>
+                        <span class="stat-value">Duo</span>
+                    </div>
+                </div>
+            </div>
+            <button id="btn-inscricao-hero" class="btn-cta">
+                <span>INSCREVA-SE AGORA</span>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+        </div>
     </section>
 
+    <!-- Tournament Image Section -->
+    <section class="tournament-showcase">
+        <div class="container">
+            <div class="showcase-grid">
+                <div class="showcase-card">
+                    <!-- SUBSTITUA ESTA URL POR UMA IMAGEM REAL -->
+                    <img src="images/tournament-action-1.jpg" alt="Free Fire Action" class="showcase-img">
+                    <div class="showcase-overlay">
+                        <h3>Batalhas Épicas</h3>
+                    </div>
+                </div>
+                <div class="showcase-card">
+                    <!-- SUBSTITUA ESTA URL POR UMA IMAGEM REAL -->
+                    <img src="images/tournament-action-2.jpg" alt="Free Fire Tournament" class="showcase-img">
+                    <div class="showcase-overlay">
+                        <h3>Competição Profissional</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
     <main class="container">
-                <section id="detalhes">
-            <h2>Detalhes e Datas</h2>
-            <ul class="lista-detalhes">
-                <li><strong>Organização:</strong> Horizon Blackbird</li>
-                <li><strong>Edição:</strong> Horizon 1°</li>
-                <li><strong>Modalidade:</strong> Duo</li>
-                <li><strong>Data do Evento:</strong> 15 de Outubro</li>
-                <li><strong>Horário do Início:</strong> 20:40 (Horário de Brasília)</li>
-                <li><strong>Horário do Check-in:</strong> 19:49 (Obrigatório!)</li>
-            </ul>
-        </section>
-
-
-
-        <section id="premiacao">
-            <h2>💰 Premiação</h2>
-            
-            <p class="nota-premio">Valor total de **R$ 49,25** a ser dividido pela dupla.</p>
-            
-            <table class="tabela-premiacao">
-                <thead>
-                    <tr>
-                        <th>Colocação</th>
-                        <th>Valor (R$)</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td class="colocacao-1">🥇 1º Lugar</td>
-                        <td>R$ 25,00</td>
-                    </tr>
-                    <tr>
-                        <td class="colocacao-2">🥈 2º Lugar</td>
-                        <td>R$ 14,50</td>
-                    </tr>
-                    <tr>
-                        <td class="colocacao-3">🥉 3º Lugar</td>
-                        <td>R$ 9,75</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
-
-
-               <section id="regras">
-            <h2>📍 Regras e Inscrição</h2>
-            
-            <div class="bloco-inscricao">
-                <h3>💰 Valor da Inscrição</h3>
-                <p class="valor">R$ 2,50 por pessoa (Total R$ 5,00 por dupla)</p>
-                <p class="prazo">Prazo Final: 16/10 às 19:30</p>
+        <!-- Detalhes Section -->
+        <section id="detalhes" class="section">
+            <div class="section-header">
+                <h2 class="section-title">Detalhes do Torneio</h2>
+                <p class="section-subtitle">Todas as informações que você precisa saber</p>
             </div>
             
-            <h3>📋 Regras Principais:</h3>
-            <ul class="lista-regras">
-                <li class="regra-proibida">🚫 Proibido uso de hack, emulador (se for mobile), ou qualquer tipo de trapaça.</li>
-                <li>Jogadores devem entrar na sala até o **horário limite** estipulado pela organização.</li>
-                <li>Cada equipe deve ter 1 líder responsável pelo contato com a organização (WhatsApp/Discord).</li>
-                <li>O descumprimento de qualquer regra resulta em **desclassificação imediata**.</li>
-                <li>A organização (Horizon Blackbird) é soberana em casos não previstos.</li>
-            </ul>
-            
-            <h3>📝 Como se Inscrever:</h3>
-            <p>Clique no botão **"INSCREVA-SE AGORA!"** e preencha o formulário com as seguintes informações:</p>
-            <ul class="info-inscricao">
-                <li>Nome da equipe / jogador</li>
-                <li>Integrantes e IDs (os IDs dos participantes)</li>
-                <li>Capitão / líder (o líder do time para contato)</li>
-                <li>Plataforma (Mobile / Emulador)</li>
-            </ul>
-            
+            <div class="details-grid">
+                <div class="detail-card">
+                    <div class="detail-icon">🎮</div>
+                    <h3 class="detail-title">Organização</h3>
+                    <p class="detail-text">Horizon Blackbird</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">🏅</div>
+                    <h3 class="detail-title">Edição</h3>
+                    <p class="detail-text">Horizon 1°</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">⚔️</div>
+                    <h3 class="detail-title">Modalidade</h3>
+                    <p class="detail-text">Duo</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">📆</div>
+                    <h3 class="detail-title">Data do Evento</h3>
+                    <p class="detail-text">15 de Outubro</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">🕐</div>
+                    <h3 class="detail-title">Início</h3>
+                    <p class="detail-text">20:40 (Horário de Brasília)</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">✅</div>
+                    <h3 class="detail-title">Check-in</h3>
+                    <p class="detail-text">19:49 (Obrigatório!)</p>
+                </div>
+            </div>
         </section>
 
+        <!-- Premiação Section -->
+        <section id="premiacao" class="section">
+            <div class="section-header">
+                <h2 class="section-title">Premiação</h2>
+                <p class="section-subtitle">Valor total de R$ 49,25 a ser dividido pela dupla</p>
+            </div>
+
+            <div class="prize-grid">
+                <div class="prize-card prize-gold">
+                    <div class="prize-medal">🥇</div>
+                    <div class="prize-rank">1º Lugar</div>
+                    <div class="prize-amount">R$ 25,00</div>
+                    <div class="prize-label">Campeão</div>
+                </div>
+                <div class="prize-card prize-silver">
+                    <div class="prize-medal">🥈</div>
+                    <div class="prize-rank">2º Lugar</div>
+                    <div class="prize-amount">R$ 14,50</div>
+                    <div class="prize-label">Vice-Campeão</div>
+                </div>
+                <div class="prize-card prize-bronze">
+                    <div class="prize-medal">🥉</div>
+                    <div class="prize-rank">3º Lugar</div>
+                    <div class="prize-amount">R$ 9,75</div>
+                    <div class="prize-label">Terceiro Colocado</div>
+                </div>
+            </div>
+
+            <!-- Prize Image -->
+            <div class="prize-image">
+                <!-- SUBSTITUA ESTA URL POR UMA IMAGEM REAL -->
+                <img src="images/prize-banner.jpg" alt="Premiação" class="prize-img">
+            </div>
+        </section>
+
+        <!-- Regras Section -->
+        <section id="regras" class="section">
+            <div class="section-header">
+                <h2 class="section-title">Regras e Inscrição</h2>
+                <p class="section-subtitle">Leia atentamente antes de se inscrever</p>
+            </div>
+
+            <!-- Registration Fee -->
+            <div class="registration-box">
+                <div class="registration-content">
+                    <div class="registration-icon">💰</div>
+                    <div class="registration-info">
+                        <h3 class="registration-title">Valor da Inscrição</h3>
+                        <div class="registration-price">R$ 2,50<span class="price-unit">/pessoa</span></div>
+                        <p class="registration-detail">Total: R$ 5,00 por dupla</p>
+                    </div>
+                </div>
+                <div class="registration-deadline">
+                    <span class="deadline-label">Prazo Final:</span>
+                    <span class="deadline-date">16/10 às 19:30</span>
+                </div>
+            </div>
+
+            <!-- Rules -->
+            <div class="rules-container">
+                <h3 class="rules-title">📋 Regras Principais</h3>
+                <div class="rules-list">
+                    <div class="rule-item rule-danger">
+                        <div class="rule-icon">🚫</div>
+                        <div class="rule-content">
+                            <strong>Proibido:</strong> Uso de hack, emulador (se for mobile), ou qualquer tipo de trapaça.
+                        </div>
+                    </div>
+                    <div class="rule-item">
+                        <div class="rule-icon">⏰</div>
+                        <div class="rule-content">
+                            Jogadores devem entrar na sala até o horário limite estipulado pela organização.
+                        </div>
+                    </div>
+                    <div class="rule-item">
+                        <div class="rule-icon">👤</div>
+                        <div class="rule-content">
+                            Cada equipe deve ter 1 líder responsável pelo contato com a organização (WhatsApp/Discord).
+                        </div>
+                    </div>
+                    <div class="rule-item">
+                        <div class="rule-icon">⚠️</div>
+                        <div class="rule-content">
+                            O descumprimento de qualquer regra resulta em <strong>desclassificação imediata</strong>.
+                        </div>
+                    </div>
+                    <div class="rule-item">
+                        <div class="rule-icon">⚖️</div>
+                        <div class="rule-content">
+                            A organização (Horizon Blackbird) é soberana em casos não previstos.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- How to Register -->
+            <div class="register-info">
+                <h3 class="register-title">📝 Como se Inscrever</h3>
+                <p class="register-description">
+                    Clique no botão "INSCREVA-SE AGORA" e preencha o formulário com as seguintes informações:
+                </p>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <div class="info-number">1</div>
+                        <div class="info-text">Nome da equipe / jogador</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-number">2</div>
+                        <div class="info-text">Integrantes e IDs dos participantes</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-number">3</div>
+                        <div class="info-text">Capitão / líder para contato</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-number">4</div>
+                        <div class="info-text">Plataforma (Mobile / Emulador)</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Final -->
+        <section class="cta-final">
+            <div class="cta-content">
+                <h2 class="cta-title">Pronto para a Batalha?</h2>
+                <p class="cta-description">Não perca a chance de participar do torneio mais épico de Free Fire!</p>
+                <button id="btn-inscricao-final" class="btn-cta">
+                    <span>GARANTIR MINHA VAGA</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+            </div>
+        </section>
     </main>
 
+    <!-- Footer -->
     <footer class="footer">
-        <p>&copy; 2025 Horizon Blackbird. Todos os direitos reservados.</p>
-        <p>Contato: +55 54 8128-7184</p>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="footer-logo">HORIZON BLACKBIRD</span>
+                <p class="footer-tagline">Organizando os melhores torneios de Free Fire</p>
+            </div>
+            <div class="footer-contact">
+                <h4 class="footer-title">Contato</h4>
+                <p class="footer-text">+55 54 8128-7184</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Horizon Blackbird. Todos os direitos reservados.</p>
+        </div>
     </footer>
 
-    <script src="script.js"></script> 
-
+    <script src="script.js"></script>
 </body>
 </html>
