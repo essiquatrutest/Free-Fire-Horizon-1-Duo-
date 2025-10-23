@@ -1,0 +1,214 @@
+/* --- ESTILOS GERAIS E RESET --- */
+:root {
+    --cor-primaria: #ff4500; /* Laranja forte - Cor de destaque (Free Fire) */
+    --cor-fundo: #121212; /* Fundo escuro */
+    --cor-texto: #e0e0e0; /* Texto claro */
+    --cor-secundaria: #333333; /* Fundo de seções/cards */
+    --cor-sucesso: #4caf50; /* Cor de sucesso/destaque positivo */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+}
+
+.container {
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* --- HEADER / BANNER --- */
+.header {
+    background-color: var(--cor-secundaria);
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 3px solid var(--cor-primaria);
+}
+
+.header h1 {
+    font-size: 1.8em; /* Ajustado para mobile */
+    color: var(--cor-primaria);
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 1em;
+    opacity: 0.8;
+}
+
+/* --- CALL TO ACTION (CTA) --- */
+.cta-section {
+    background-color: #202020;
+    text-align: center;
+    padding: 15px 20px;
+    border-bottom: 2px solid var(--cor-fundo);
+}
+
+.cta-section p {
+    font-size: 1.1em;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+#btn-inscricao {
+    background-color: var(--cor-sucesso);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    width: 100%; /* Ocupa a largura total no mobile */
+}
+
+#btn-inscricao:hover {
+    background-color: #388e3c; /* Verde mais escuro no hover */
+}
+
+/* --- SEÇÕES PRINCIPAIS --- */
+section {
+    margin-bottom: 30px;
+    padding: 15px;
+    background-color: var(--cor-secundaria);
+    border-radius: 10px;
+}
+
+section h2 {
+    color: var(--cor-primaria);
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #444;
+    padding-bottom: 5px;
+}
+
+/* --- FOOTER --- */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #000;
+    font-size: 0.8em;
+    margin-top: 30px;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+
+/* --- PREMIAÇÃO (Tabela) --- */
+
+.nota-premio {
+    margin-bottom: 15px;
+    padding: 10px;
+    background-color: #444;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.tabela-premiacao {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.tabela-premiacao th, .tabela-premiacao td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #444;
+}
+
+.tabela-premiacao th {
+    background-color: var(--cor-primaria);
+    color: white;
+    text-transform: uppercase;
+    font-size: 0.9em;
+}
+
+.tabela-premiacao tr:nth-child(even) {
+    background-color: #282828; /* Fundo levemente diferente para linhas pares */
+}
+
+/* Destaques visuais para as colocações */
+.colocacao-1 {
+    font-weight: bold;
+    color: gold; /* Ouro */
+}
+.colocacao-2 {
+    font-weight: bold;
+    color: silver; /* Prata */
+}
+.colocacao-3 {
+    font-weight: bold;
+    color: #cd7f32; /* Bronze */
+}
+
+/* --- ESTILOS DE LISTAS GERAIS (Regras e Detalhes) --- */
+
+.lista-detalhes, .lista-regras, .info-inscricao {
+    list-style: none;
+    padding-left: 0;
+}
+
+.lista-detalhes li, .lista-regras li, .info-inscricao li {
+    background-color: #282828;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-left: 4px solid var(--cor-primaria);
+    border-radius: 4px;
+}
+
+.lista-detalhes strong {
+    color: var(--cor-primaria);
+}
+
+.lista-regras li {
+    border-left-color: #388e3c; /* Verde sutil para regras normais */
+}
+
+.regra-proibida {
+    font-weight: bold;
+    color: #ff6347; /* Vermelho para destaque de proibições */
+    border-left-color: #ff6347 !important;
+}
+
+
+/* --- BLOCO DE INSCRIÇÃO (Destaque do Valor) --- */
+
+.bloco-inscricao {
+    text-align: center;
+    padding: 20px;
+    margin: 15px 0;
+    background-color: #444;
+    border-radius: 8px;
+    border: 2px solid var(--cor-primaria);
+}
+
+.bloco-inscricao h3 {
+    color: var(--cor-texto);
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.valor {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--cor-sucesso);
+    margin-bottom: 5px;
+}
+
+.prazo {
+    font-size: 1em;
+    color: #ccc;
+    font-style: italic;
+}
