@@ -4,294 +4,319 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Free Fire Horizon 1° | Campeonato Oficial</title>
-    <link rel="stylesheet" href="style.css">
+    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <span class="logo-text">HORIZON</span>
-                <span class="logo-accent">BLACKBIRD</span>
-            </div>
-            <div class="nav-links">
-                <a href="#detalhes" class="nav-link">Detalhes</a>
-                <a href="#premiacao" class="nav-link">Premiação</a>
-                <a href="#regras" class="nav-link">Regras</a>
-                <button id="btn-inscricao-nav" class="btn-primary">Inscrever-se</button>
-            </div>
+
+    <!-- ==================== NAVIGATION ==================== -->
+    <nav class="nav">
+        <div class="nav__container">
+            <a href="#" class="nav__logo">
+                <span class="logo__primary">HORIZON</span>
+                <span class="logo__secondary">1°</span>
+            </a>
+            
+            <ul class="nav__menu">
+                <li><a href="#detalhes" class="nav__link">Detalhes</a></li>
+                <li><a href="#premiacao" class="nav__link">Premiação</a></li>
+                <li><a href="#regras" class="nav__link">Regras</a></li>
+            </ul>
+            
+            <button class="btn btn--primary btn--nav" id="btn-nav">
+                Inscrever-se
+            </button>
         </div>
     </nav>
 
-    <!-- Hero Section -->
+    <!-- ==================== HERO ==================== -->
     <section class="hero">
-        <div class="hero-background">
-            <!-- SUBSTITUA ESTA URL POR UMA IMAGEM REAL DO FREE FIRE -->
-            <img src="images/hero-background.jpg" alt="Free Fire Tournament" class="hero-img">
-            <div class="hero-overlay"></div>
-        </div>
-        <div class="hero-content">
-            <div class="hero-badge">
-                <span class="badge-text">🏆 Campeonato Oficial</span>
-            </div>
-            <h1 class="hero-title">
-                <span class="title-main">FREE FIRE</span>
-                <span class="title-sub">HORIZON 1°</span>
-            </h1>
-            <p class="hero-description">
-                Prepare-se para a batalha mais épica organizada pela Horizon Blackbird
-            </p>
-            <div class="hero-stats">
-                <div class="stat-card">
-                    <div class="stat-icon">📅</div>
-                    <div class="stat-info">
-                        <span class="stat-label">Data</span>
-                        <span class="stat-value">15 de Outubro</span>
-                    </div>
-                </div>
-                <div class="stat-card">
-                    <div class="stat-icon">⏰</div>
-                    <div class="stat-info">
-                        <span class="stat-label">Horário</span>
-                        <span class="stat-value">20:40 BRT</span>
-                    </div>
-                </div>
-                <div class="stat-card">
-                    <div class="stat-icon">👥</div>
-                    <div class="stat-info">
-                        <span class="stat-label">Modo</span>
-                        <span class="stat-value">Duo</span>
-                    </div>
-                </div>
-            </div>
-            <button id="btn-inscricao-hero" class="btn-cta">
-                <span>INSCREVA-SE AGORA</span>
-                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                    <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                </svg>
-            </button>
-        </div>
-    </section>
-
-    <!-- Tournament Image Section -->
-    <section class="tournament-showcase">
-        <div class="container">
-            <div class="showcase-grid">
-                <div class="showcase-card">
-                    <!-- SUBSTITUA ESTA URL POR UMA IMAGEM REAL -->
-                    <img src="images/tournament-action-1.jpg" alt="Free Fire Action" class="showcase-img">
-                    <div class="showcase-overlay">
-                        <h3>Batalhas Épicas</h3>
-                    </div>
-                </div>
-                <div class="showcase-card">
-                    <!-- SUBSTITUA ESTA URL POR UMA IMAGEM REAL -->
-                    <img src="images/tournament-action-2.jpg" alt="Free Fire Tournament" class="showcase-img">
-                    <div class="showcase-overlay">
-                        <h3>Competição Profissional</h3>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Main Content -->
-    <main class="container">
-        <!-- Detalhes Section -->
-        <section id="detalhes" class="section">
-            <div class="section-header">
-                <h2 class="section-title">Detalhes do Torneio</h2>
-                <p class="section-subtitle">Todas as informações que você precisa saber</p>
+        <div class="hero__container">
+            <div class="hero__badge">
+                <span class="badge__icon">🏆</span>
+                <span class="badge__text">Campeonato Oficial Free Fire</span>
             </div>
             
-            <div class="details-grid">
-                <div class="detail-card">
-                    <div class="detail-icon">🎮</div>
-                    <h3 class="detail-title">Organização</h3>
-                    <p class="detail-text">Horizon Blackbird</p>
-                </div>
-                <div class="detail-card">
-                    <div class="detail-icon">🏅</div>
-                    <h3 class="detail-title">Edição</h3>
-                    <p class="detail-text">Horizon 1°</p>
-                </div>
-                <div class="detail-card">
-                    <div class="detail-icon">⚔️</div>
-                    <h3 class="detail-title">Modalidade</h3>
-                    <p class="detail-text">Duo</p>
-                </div>
-                <div class="detail-card">
-                    <div class="detail-icon">📆</div>
-                    <h3 class="detail-title">Data do Evento</h3>
-                    <p class="detail-text">15 de Outubro</p>
-                </div>
-                <div class="detail-card">
-                    <div class="detail-icon">🕐</div>
-                    <h3 class="detail-title">Início</h3>
-                    <p class="detail-text">20:40 (Horário de Brasília)</p>
-                </div>
-                <div class="detail-card">
-                    <div class="detail-icon">✅</div>
-                    <h3 class="detail-title">Check-in</h3>
-                    <p class="detail-text">19:49 (Obrigatório!)</p>
-                </div>
+            <h1 class="hero__title">
+                Horizon 1° Edition
+            </h1>
+            
+            <p class="hero__subtitle">
+                Prepare-se para a batalha mais épica organizada pela Horizon Blackbird.<br>
+                Inscrições abertas para o modo Duo.
+            </p>
+            
+            <div class="hero__actions">
+                <button class="btn btn--primary btn--large" id="btn-hero">
+                    Inscrever-se Agora
+                    <svg class="btn__icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
             </div>
-        </section>
-
-        <!-- Premiação Section -->
-        <section id="premiacao" class="section">
-            <div class="section-header">
-                <h2 class="section-title">Premiação</h2>
-                <p class="section-subtitle">Valor total de R$ 49,25 a ser dividido pela dupla</p>
-            </div>
-
-            <div class="prize-grid">
-                <div class="prize-card prize-gold">
-                    <div class="prize-medal">🥇</div>
-                    <div class="prize-rank">1º Lugar</div>
-                    <div class="prize-amount">R$ 25,00</div>
-                    <div class="prize-label">Campeão</div>
-                </div>
-                <div class="prize-card prize-silver">
-                    <div class="prize-medal">🥈</div>
-                    <div class="prize-rank">2º Lugar</div>
-                    <div class="prize-amount">R$ 14,50</div>
-                    <div class="prize-label">Vice-Campeão</div>
-                </div>
-                <div class="prize-card prize-bronze">
-                    <div class="prize-medal">🥉</div>
-                    <div class="prize-rank">3º Lugar</div>
-                    <div class="prize-amount">R$ 9,75</div>
-                    <div class="prize-label">Terceiro Colocado</div>
-                </div>
-            </div>
-
-            <!-- Prize Image -->
-            <div class="prize-image">
-                <!-- SUBSTITUA ESTA URL POR UMA IMAGEM REAL -->
-                <img src="images/prize-banner.jpg" alt="Premiação" class="prize-img">
-            </div>
-        </section>
-
-        <!-- Regras Section -->
-        <section id="regras" class="section">
-            <div class="section-header">
-                <h2 class="section-title">Regras e Inscrição</h2>
-                <p class="section-subtitle">Leia atentamente antes de se inscrever</p>
-            </div>
-
-            <!-- Registration Fee -->
-            <div class="registration-box">
-                <div class="registration-content">
-                    <div class="registration-icon">💰</div>
-                    <div class="registration-info">
-                        <h3 class="registration-title">Valor da Inscrição</h3>
-                        <div class="registration-price">R$ 2,50<span class="price-unit">/pessoa</span></div>
-                        <p class="registration-detail">Total: R$ 5,00 por dupla</p>
+            
+            <div class="hero__stats">
+                <div class="stat">
+                    <div class="stat__icon">📅</div>
+                    <div class="stat__content">
+                        <div class="stat__label">Data</div>
+                        <div class="stat__value">15 de Outubro</div>
                     </div>
                 </div>
-                <div class="registration-deadline">
-                    <span class="deadline-label">Prazo Final:</span>
-                    <span class="deadline-date">16/10 às 19:30</span>
+                
+                <div class="stat">
+                    <div class="stat__icon">⏰</div>
+                    <div class="stat__content">
+                        <div class="stat__label">Horário</div>
+                        <div class="stat__value">20:40 BRT</div>
+                    </div>
+                </div>
+                
+                <div class="stat">
+                    <div class="stat__icon">👥</div>
+                    <div class="stat__content">
+                        <div class="stat__label">Modalidade</div>
+                        <div class="stat__value">Duo</div>
+                    </div>
                 </div>
             </div>
+        </div>
+    </section>
 
-            <!-- Rules -->
-            <div class="rules-container">
-                <h3 class="rules-title">📋 Regras Principais</h3>
-                <div class="rules-list">
-                    <div class="rule-item rule-danger">
-                        <div class="rule-icon">🚫</div>
-                        <div class="rule-content">
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main class="main">
+        
+        <!-- DETALHES SECTION -->
+        <section class="section" id="detalhes">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__tag">Informações</span>
+                    <h2 class="section__title">Detalhes do Torneio</h2>
+                    <p class="section__description">
+                        Confira todas as informações importantes sobre o campeonato
+                    </p>
+                </div>
+                
+                <div class="grid grid--3">
+                    <div class="card">
+                        <div class="card__icon">🎮</div>
+                        <h3 class="card__title">Organização</h3>
+                        <p class="card__text">Horizon Blackbird</p>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card__icon">🏅</div>
+                        <h3 class="card__title">Edição</h3>
+                        <p class="card__text">Horizon 1°</p>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card__icon">⚔️</div>
+                        <h3 class="card__title">Modalidade</h3>
+                        <p class="card__text">Duo</p>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card__icon">📆</div>
+                        <h3 class="card__title">Data do Evento</h3>
+                        <p class="card__text">15 de Outubro</p>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card__icon">🕐</div>
+                        <h3 class="card__title">Início</h3>
+                        <p class="card__text">20:40 (Horário de Brasília)</p>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card__icon">✅</div>
+                        <h3 class="card__title">Check-in</h3>
+                        <p class="card__text">19:49 (Obrigatório!)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PREMIAÇÃO SECTION -->
+        <section class="section section--alt" id="premiacao">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__tag">Prêmios</span>
+                    <h2 class="section__title">Premiação Total</h2>
+                    <p class="section__description">
+                        R$ 49,25 a ser dividido entre a dupla vencedora
+                    </p>
+                </div>
+                
+                <div class="grid grid--3">
+                    <div class="prize prize--gold">
+                        <div class="prize__medal">🥇</div>
+                        <div class="prize__rank">1º Lugar</div>
+                        <div class="prize__amount">R$ 25,00</div>
+                        <div class="prize__label">Campeão</div>
+                    </div>
+                    
+                    <div class="prize prize--silver">
+                        <div class="prize__medal">🥈</div>
+                        <div class="prize__rank">2º Lugar</div>
+                        <div class="prize__amount">R$ 14,50</div>
+                        <div class="prize__label">Vice-Campeão</div>
+                    </div>
+                    
+                    <div class="prize prize--bronze">
+                        <div class="prize__medal">🥉</div>
+                        <div class="prize__rank">3º Lugar</div>
+                        <div class="prize__amount">R$ 9,75</div>
+                        <div class="prize__label">Terceiro Colocado</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- REGRAS SECTION -->
+        <section class="section" id="regras">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__tag">Importante</span>
+                    <h2 class="section__title">Regras e Inscrição</h2>
+                    <p class="section__description">
+                        Leia atentamente antes de se inscrever no torneio
+                    </p>
+                </div>
+                
+                <!-- Registration Fee -->
+                <div class="registration">
+                    <div class="registration__header">
+                        <div class="registration__icon">💰</div>
+                        <div class="registration__info">
+                            <h3 class="registration__title">Valor da Inscrição</h3>
+                            <div class="registration__price">
+                                <span class="price__value">R$ 2,50</span>
+                                <span class="price__unit">por pessoa</span>
+                            </div>
+                            <p class="registration__detail">Total: R$ 5,00 por dupla</p>
+                        </div>
+                    </div>
+                    <div class="registration__deadline">
+                        <span class="deadline__label">Prazo Final:</span>
+                        <span class="deadline__value">16/10 às 19:30</span>
+                    </div>
+                </div>
+                
+                <!-- Rules List -->
+                <div class="rules">
+                    <h3 class="rules__title">Regras Principais</h3>
+                    
+                    <div class="rule rule--danger">
+                        <div class="rule__icon">🚫</div>
+                        <div class="rule__content">
                             <strong>Proibido:</strong> Uso de hack, emulador (se for mobile), ou qualquer tipo de trapaça.
                         </div>
                     </div>
-                    <div class="rule-item">
-                        <div class="rule-icon">⏰</div>
-                        <div class="rule-content">
+                    
+                    <div class="rule">
+                        <div class="rule__icon">⏰</div>
+                        <div class="rule__content">
                             Jogadores devem entrar na sala até o horário limite estipulado pela organização.
                         </div>
                     </div>
-                    <div class="rule-item">
-                        <div class="rule-icon">👤</div>
-                        <div class="rule-content">
-                            Cada equipe deve ter 1 líder responsável pelo contato com a organização (WhatsApp/Discord).
+                    
+                    <div class="rule">
+                        <div class="rule__icon">👤</div>
+                        <div class="rule__content">
+                            Cada equipe deve ter 1 líder responsável pelo contato com a organização.
                         </div>
                     </div>
-                    <div class="rule-item">
-                        <div class="rule-icon">⚠️</div>
-                        <div class="rule-content">
+                    
+                    <div class="rule">
+                        <div class="rule__icon">⚠️</div>
+                        <div class="rule__content">
                             O descumprimento de qualquer regra resulta em <strong>desclassificação imediata</strong>.
                         </div>
                     </div>
-                    <div class="rule-item">
-                        <div class="rule-icon">⚖️</div>
-                        <div class="rule-content">
+                    
+                    <div class="rule">
+                        <div class="rule__icon">⚖️</div>
+                        <div class="rule__content">
                             A organização (Horizon Blackbird) é soberana em casos não previstos.
                         </div>
                     </div>
                 </div>
-            </div>
-
-            <!-- How to Register -->
-            <div class="register-info">
-                <h3 class="register-title">📝 Como se Inscrever</h3>
-                <p class="register-description">
-                    Clique no botão "INSCREVA-SE AGORA" e preencha o formulário com as seguintes informações:
-                </p>
-                <div class="info-grid">
-                    <div class="info-item">
-                        <div class="info-number">1</div>
-                        <div class="info-text">Nome da equipe / jogador</div>
-                    </div>
-                    <div class="info-item">
-                        <div class="info-number">2</div>
-                        <div class="info-text">Integrantes e IDs dos participantes</div>
-                    </div>
-                    <div class="info-item">
-                        <div class="info-number">3</div>
-                        <div class="info-text">Capitão / líder para contato</div>
-                    </div>
-                    <div class="info-item">
-                        <div class="info-number">4</div>
-                        <div class="info-text">Plataforma (Mobile / Emulador)</div>
+                
+                <!-- How to Register -->
+                <div class="instructions">
+                    <h3 class="instructions__title">Como se Inscrever</h3>
+                    <p class="instructions__description">
+                        Clique no botão "Inscrever-se" e preencha o formulário com os seguintes dados:
+                    </p>
+                    
+                    <div class="grid grid--2">
+                        <div class="instruction">
+                            <div class="instruction__number">1</div>
+                            <div class="instruction__text">Nome da equipe e jogadores</div>
+                        </div>
+                        
+                        <div class="instruction">
+                            <div class="instruction__number">2</div>
+                            <div class="instruction__text">IDs dos participantes</div>
+                        </div>
+                        
+                        <div class="instruction">
+                            <div class="instruction__number">3</div>
+                            <div class="instruction__text">Capitão para contato</div>
+                        </div>
+                        
+                        <div class="instruction">
+                            <div class="instruction__number">4</div>
+                            <div class="instruction__text">Plataforma utilizada</div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- CTA Final -->
-        <section class="cta-final">
-            <div class="cta-content">
-                <h2 class="cta-title">Pronto para a Batalha?</h2>
-                <p class="cta-description">Não perca a chance de participar do torneio mais épico de Free Fire!</p>
-                <button id="btn-inscricao-final" class="btn-cta">
-                    <span>GARANTIR MINHA VAGA</span>
-                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                        <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                    </svg>
-                </button>
+        <!-- CTA SECTION -->
+        <section class="section section--cta">
+            <div class="container">
+                <div class="cta">
+                    <h2 class="cta__title">Pronto para a Batalha?</h2>
+                    <p class="cta__description">
+                        Garanta sua vaga no torneio mais épico de Free Fire!
+                    </p>
+                    <button class="btn btn--primary btn--large" id="btn-footer">
+                        Garantir Minha Vaga
+                        <svg class="btn__icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
             </div>
         </section>
+
     </main>
 
-    <!-- Footer -->
+    <!-- ==================== FOOTER ==================== -->
     <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-brand">
-                <span class="footer-logo">HORIZON BLACKBIRD</span>
-                <p class="footer-tagline">Organizando os melhores torneios de Free Fire</p>
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <div class="footer__logo">HORIZON BLACKBIRD</div>
+                    <p class="footer__tagline">Organizando os melhores torneios</p>
+                </div>
+                
+                <div class="footer__contact">
+                    <h4 class="footer__heading">Contato</h4>
+                    <p class="footer__info">+55 54 8128-7184</p>
+                </div>
             </div>
-            <div class="footer-contact">
-                <h4 class="footer-title">Contato</h4>
-                <p class="footer-text">+55 54 8128-7184</p>
+            
+            <div class="footer__bottom">
+                <p>&copy; 2025 Horizon Blackbird. Todos os direitos reservados.</p>
             </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2025 Horizon Blackbird. Todos os direitos reservados.</p>
         </div>
     </footer>
 

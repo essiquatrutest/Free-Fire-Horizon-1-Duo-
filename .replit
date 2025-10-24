@@ -41,6 +41,10 @@ externalPort = 3001
 localPort = 34047
 externalPort = 3000
 
+[[ports]]
+localPort = 42123
+externalPort = 3002
+
 [deployment]
 deploymentTarget = "autoscale"
 run = ["npx", "http-server", ".", "-p", "5000", "-a", "0.0.0.0"]

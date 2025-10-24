@@ -1,103 +1,174 @@
 # Free Fire Horizon 1° Tournament Website
 
 ## Overview
-Site profissional e moderno para o torneio Free Fire organizado pela Horizon Blackbird. Design minimalista, limpo e avançado seguindo as tendências de 2025.
+Site profissional clean com design moderno e minimalista para o torneio Free Fire organizado pela Horizon Blackbird. Interface clara, organizada e elegante seguindo as melhores práticas de 2025.
 
 **Idioma:** Português (Brasil)  
 **Tipo:** Website estático HTML/CSS/JavaScript  
+**Tema:** Light (Claro e Profissional)  
 **Objetivo:** Informações do torneio e inscrição de jogadores
 
 ## Estrutura do Projeto
 ```
-├── index.html          # Página principal
-├── style.css           # Estilos modernos 2025
-├── script.js           # Funcionalidades e animações
-└── images/             # Imagens do site
-    ├── LEIA-ME.txt     # Instruções para substituir imagens
-    ├── hero-background.jpg          # ⚠️ SUBSTITUIR
-    ├── tournament-action-1.jpg      # ⚠️ SUBSTITUIR
-    ├── tournament-action-2.jpg      # ⚠️ SUBSTITUIR
-    └── prize-banner.jpg             # ⚠️ SUBSTITUIR
+├── index.html          # HTML semântico e organizado
+├── style.css           # CSS moderno com sistema de design
+├── script.js           # JavaScript bem documentado
+├── README.md           # Documentação em português
+└── images/             # Pasta para imagens futuras
 ```
 
 ## Estado Atual
-- ✅ Design moderno e minimalista 2025 implementado
-- ✅ Navegação profissional com smooth scroll
-- ✅ Hero section épica com gradientes
-- ✅ Cards de informação com efeitos hover
-- ✅ Seção de premiação estilizada
-- ✅ Formulário de inscrição integrado
-- ✅ Animações e micro-interações
-- ✅ 100% responsivo para mobile
-- ⚠️ Imagens placeholder - **necessário substituir por imagens reais**
+- ✅ Design clean e minimalista 2025
+- ✅ Tema claro profissional
+- ✅ Código super organizado e comentado
+- ✅ Navegação moderna com smooth scroll
+- ✅ Sistema de cores moderno
+- ✅ Tipografia Poppins (Google Fonts)
+- ✅ Cards com efeitos hover elegantes
+- ✅ Animações suaves e profissionais
+- ✅ 100% responsivo
+- ✅ Botões de inscrição funcionais
 
 ## Stack Tecnológica
-- **Frontend:** HTML5, CSS3 (Design System moderno), Vanilla JavaScript
-- **Tipografia:** Inter (Google Fonts)
+- **Frontend:** HTML5 semântico, CSS3 moderno, JavaScript ES6+
+- **Tipografia:** Poppins (Google Fonts)
 - **Servidor:** http-server (desenvolvimento)
 - **Deploy:** Configurado para Replit Autoscale
 
-## Características de Design 2025
+## Design System 2025
 
-### Estilo Visual
-- **Glassmorphism** - Efeitos de vidro translúcido
-- **Gradientes sutis** - Transições de cores modernas
-- **Tipografia grande** - Títulos impactantes
-- **Espaçamento generoso** - Layout respirável
-- **Dark mode nativo** - Cores profissionais
-- **Micro-animações** - Interações fluidas
+### Filosofia de Design
+- **Clean & Minimal** - Foco no conteúdo, sem distrações
+- **Professional** - Cores neutras e elegantes
+- **Modern** - Tendências atuais de UI/UX
+- **Accessible** - Alto contraste e legibilidade
+- **Organized** - Hierarquia visual clara
 
-### Paleta de Cores
-- Primária: #FF4500 (Laranja Free Fire)
-- Accent: #00D9FF (Ciano)
-- Background: #0A0E27 (Azul escuro)
-- Cards: #151932, #1E2440
-- Texto: #FFFFFF, #A0AEC0
+### Paleta de Cores (Tema Claro)
+```css
+Primária:    #FF6B35 (Laranja vibrante)
+Preto:       #0A0A0A, #171717 (Textos)
+Cinzas:      #525252, #737373 (Textos secundários)
+Brancos:     #FFFFFF, #FAFAFA, #F5F5F5 (Backgrounds)
+Bordas:      #E8E8E8, #D4D4D4
+Sucesso:     #22C55E
+Aviso:       #F59E0B
+Perigo:      #EF4444
+```
 
-### Componentes
-- ✨ Navbar fixa com blur backdrop
-- 🎯 Hero section full-screen
-- 📊 Cards informativos com hover
-- 🏆 Grid de premiação
-- 📋 Lista de regras estilizada
-- 🎮 Seções showcase de imagens
-- 📱 Design 100% responsivo
+### Tipografia
+- **Fonte:** Poppins (moderna e legível)
+- **Pesos:** 300, 400, 500, 600, 700, 800, 900
+- **Títulos:** 800-900 (extrabold/black)
+- **Corpo:** 400-500 (regular/medium)
+- **Destaque:** 600-700 (semibold/bold)
 
-## Funcionalidades
+### Espaçamento Consistente
+```css
+xs:  0.5rem (8px)
+sm:  1rem   (16px)
+md:  1.5rem (24px)
+lg:  2rem   (32px)
+xl:  3rem   (48px)
+2xl: 4rem   (64px)
+3xl: 6rem   (96px)
+```
+
+### Border Radius
+```css
+sm:   8px   (pequenos elementos)
+md:   12px  (cards padrão)
+lg:   16px  (cards grandes)
+xl:   24px  (seções)
+full: 999px (botões, badges)
+```
+
+### Sombras Sutis
+```css
+sm: Sombra leve
+md: Sombra média (hover)
+lg: Sombra grande (elevação)
+xl: Sombra extra (ênfase máxima)
+```
+
+## Organização do Código
+
+### HTML (index.html)
+- ✅ Estrutura semântica clara
+- ✅ Comentários por seção
+- ✅ Classes BEM-like organizadas
+- ✅ Acessibilidade considerada
+- ✅ Meta tags otimizadas
+
+### CSS (style.css)
+- ✅ CSS Variables para tudo
+- ✅ Comentários por seção
+- ✅ Mobile-first approach
+- ✅ Transições consistentes
+- ✅ Sistema de grid reutilizável
+- ✅ Código modular e escalável
+
+### JavaScript (script.js)
+- ✅ ES6+ moderno
+- ✅ JSDoc comments
+- ✅ Funções bem nomeadas
+- ✅ Event listeners organizados
+- ✅ Código limpo e legível
+
+## Componentes Principais
 
 ### Navegação
-- Links de navegação com smooth scroll
-- Navbar transparente que muda ao rolar
-- Múltiplos botões de inscrição estratégicos
+- Navbar fixa com blur backdrop
+- Logo moderno "HORIZON 1°"
+- Links com animação de sublinhado
+- Botão CTA destacado
 
-### Animações
-- Entrada suave de elementos ao rolar (scroll reveal)
-- Efeitos hover em cards e botões
-- Medalhas flutuantes na seção de premiação
-- Transições suaves em toda a interface
+### Hero Section
+- Badge com ícone de troféu
+- Título grande com gradiente
+- Subtítulo descritivo
+- Botão principal de inscrição
+- 3 cards informativos
+
+### Cards de Detalhes
+- Grid responsivo 3 colunas
+- Ícones grandes e claros
+- Hover com elevação
+- Bordas sutis
+
+### Premiação
+- Cards especiais por colocação
+- Cores de medalha (ouro, prata, bronze)
+- Efeitos hover únicos
+- Medalhas com animação float
+
+### Regras
+- Box laranja destacado para valor
+- Lista de regras com ícones
+- Regra de perigo em destaque
+- Instruções numeradas em grid
+
+### Footer
+- Design escuro contrastante
+- Informações de contato
+- Copyright centralizado
+
+## Funcionalidades JavaScript
 
 ### Inscrição
-- Botões em 3 locais estratégicos (navbar, hero, final)
-- Redirecionamento para Google Forms
-- Abertura em nova aba
+- 3 botões estratégicos (nav, hero, footer)
+- Abre formulário em nova aba
+- Função reutilizável
 
-## Imagens a Substituir
+### Navegação
+- Smooth scroll para seções
+- Compensação de navbar fixa
+- Event listeners organizados
 
-⚠️ **IMPORTANTE:** O site possui imagens placeholder que devem ser substituídas por imagens reais do Free Fire.
-
-Consulte o arquivo `images/LEIA-ME.txt` para instruções detalhadas sobre:
-1. Quais imagens substituir
-2. Tamanhos recomendados
-3. Tipos de imagens sugeridas
-
-### Lista de Substituição
-1. **hero-background.jpg** (1920x1080px) - Banner principal
-2. **tournament-action-1.jpg** (800x450px) - Ação do torneio
-3. **tournament-action-2.jpg** (800x450px) - Ação do torneio
-4. **prize-banner.jpg** (1200x400px) - Banner de premiação
-
-## Como Executar
-O site é servido automaticamente via http-server na porta 5000 e está acessível através do preview web do Replit.
+### Scroll Effects
+- Navbar muda sombra ao rolar
+- Animação de entrada em cards
+- Intersection Observer moderno
 
 ## Informações do Torneio
 - **Data:** 15 de Outubro
@@ -107,27 +178,49 @@ O site é servido automaticamente via http-server na porta 5000 e está acessív
 - **Inscrição:** R$ 2,50/pessoa (R$ 5,00/dupla)
 - **Prazo:** 16/10 às 19:30
 
-### Premiação
+### Premiação Total: R$ 49,25
 - 🥇 1º Lugar: R$ 25,00
 - 🥈 2º Lugar: R$ 14,50
 - 🥉 3º Lugar: R$ 9,75
-- **Total:** R$ 49,25 (dividido pela dupla)
 
 ## Alterações Recentes
-- **2025-10-23:** Redesign completo para 2025
-  - Implementado design moderno e minimalista
-  - Adicionado sistema de cores profissional
-  - Criado hero section impactante
-  - Implementadas animações e transições
-  - Adicionado glassmorphism e gradientes
-  - Melhorada responsividade mobile
-  - Integrada fonte Inter do Google Fonts
-  - Criados placeholders para imagens
-  - Adicionadas micro-interações
-  - Implementado smooth scroll
+- **2025-10-24:** Redesign completo tema claro
+  - Implementado design clean e minimalista
+  - Mudança para tema claro profissional
+  - Reorganização completa do código
+  - Sistema de cores moderno
+  - Tipografia Poppins
+  - CSS Variables organizadas
+  - Comentários detalhados em todos os arquivos
+  - Código JavaScript modular
+  - Semântica HTML melhorada
+  - Acessibilidade aprimorada
+  - Sistema de grid responsivo
 
 ## Próximos Passos
-1. ⚠️ Substituir as 4 imagens placeholder por imagens reais
-2. ✅ Testar responsividade em diferentes dispositivos
-3. ✅ Verificar funcionamento dos botões de inscrição
-4. ✅ Publicar no Replit Deploy
+1. ✅ Testar responsividade
+2. ✅ Verificar botões de inscrição
+3. ✅ Validar acessibilidade
+4. ✅ Otimizar performance
+5. ⚠️ Adicionar imagens reais (opcional)
+6. ✅ Publicar quando pronto
+
+## Características Técnicas
+
+### Performance
+- CSS otimizado
+- JavaScript eficiente
+- Fontes com preconnect
+- Transições com GPU
+
+### Acessibilidade
+- Contraste adequado
+- Hierarquia clara
+- Semântica HTML
+- Navegação por teclado
+
+### SEO
+- Meta tags corretas
+- Estrutura semântica
+- Títulos hierárquicos
+- Performance otimizada

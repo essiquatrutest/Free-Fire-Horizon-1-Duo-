@@ -1,83 +1,114 @@
-// URL do formulário de inscrição
-const URL_INSCRICAO = 'https://docs.google.com/forms/d/e/1FAIpQLSc_EfDCet8LdAIeVDfUxzak8hydJGWlFb9x3CsGAUXT37zjPA/viewform?usp=publish-editor';
+/**
+ * Free Fire Tournament Website
+ * Registration and interaction handlers
+ */
 
-// Função para redirecionar para inscrição
-function redirecionarParaInscricao() {
-    window.open(URL_INSCRICAO, '_blank');
+// ==================== CONFIGURATION ====================
+const REGISTRATION_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSc_EfDCet8LdAIeVDfUxzak8hydJGWlFb9x3CsGAUXT37zjPA/viewform?usp=publish-editor';
+
+// ==================== FUNCTIONS ====================
+
+/**
+ * Opens registration form in a new tab
+ */
+function openRegistration() {
+    window.open(REGISTRATION_URL, '_blank');
 }
 
-// Adicionar event listeners para todos os botões de inscrição
-document.addEventListener('DOMContentLoaded', function() {
-    // Botões de inscrição
-    const botoesInscricao = [
-        document.getElementById('btn-inscricao-nav'),
-        document.getElementById('btn-inscricao-hero'),
-        document.getElementById('btn-inscricao-final')
-    ];
-
-    botoesInscricao.forEach(botao => {
-        if (botao) {
-            botao.addEventListener('click', redirecionarParaInscricao);
-        }
-    });
-
-    // Smooth scroll para links de navegação
-    const navLinks = document.querySelectorAll('.nav-link');
-    navLinks.forEach(link => {
-        link.addEventListener('click', function(e) {
-            e.preventDefault();
-            const targetId = this.getAttribute('href');
-            const targetSection = document.querySelector(targetId);
-            
-            if (targetSection) {
-                const offsetTop = targetSection.offsetTop - 80;
-                window.scrollTo({
-                    top: offsetTop,
-                    behavior: 'smooth'
-                });
-            }
+/**
+ * Smooth scroll to section
+ * @param {string} targetId - ID of target section
+ */
+function smoothScrollTo(targetId) {
+    const targetSection = document.querySelector(targetId);
+    
+    if (targetSection) {
+        const navHeight = 80;
+        const targetPosition = targetSection.offsetTop - navHeight;
+        
+        window.scrollTo({
+            top: targetPosition,
+            behavior: 'smooth'
         });
-    });
+    }
+}
 
-    // Navbar transparência ao rolar
-    const navbar = document.querySelector('.navbar');
-    let lastScroll = 0;
+/**
+ * Update navbar on scroll
+ */
+function handleNavScroll() {
+    const nav = document.querySelector('.nav');
+    const scrolled = window.pageYOffset > 50;
+    
+    if (scrolled) {
+        nav.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.08)';
+        nav.style.backgroundColor = 'rgba(255, 255, 255, 0.98)';
+    } else {
+        nav.style.boxShadow = 'none';
+        nav.style.backgroundColor = 'rgba(255, 255, 255, 0.95)';
+    }
+}
 
-    window.addEventListener('scroll', function() {
-        const currentScroll = window.pageYOffset;
-
-        if (currentScroll > 100) {
-            navbar.style.background = 'rgba(10, 14, 39, 0.95)';
-            navbar.style.boxShadow = '0 4px 16px rgba(0, 0, 0, 0.2)';
-        } else {
-            navbar.style.background = 'rgba(10, 14, 39, 0.8)';
-            navbar.style.boxShadow = 'none';
-        }
-
-        lastScroll = currentScroll;
-    });
-
-    // Animação de entrada para elementos ao rolar
-    const observerOptions = {
-        threshold: 0.1,
-        rootMargin: '0px 0px -50px 0px'
-    };
-
-    const observer = new IntersectionObserver(function(entries) {
+/**
+ * Animate elements on scroll
+ */
+function animateOnScroll() {
+    const elements = document.querySelectorAll('.card, .prize, .rule, .instruction');
+    
+    const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
                 entry.target.style.opacity = '1';
                 entry.target.style.transform = 'translateY(0)';
             }
         });
-    }, observerOptions);
-
-    // Observar cards e seções
-    const animatedElements = document.querySelectorAll('.detail-card, .prize-card, .rule-item, .showcase-card');
-    animatedElements.forEach(el => {
-        el.style.opacity = '0';
-        el.style.transform = 'translateY(30px)';
-        el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
-        observer.observe(el);
+    }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
     });
+    
+    elements.forEach(element => {
+        element.style.opacity = '0';
+        element.style.transform = 'translateY(30px)';
+        element.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+        observer.observe(element);
+    });
+}
+
+// ==================== EVENT LISTENERS ====================
+
+/**
+ * Initialize all event listeners when DOM is ready
+ */
+document.addEventListener('DOMContentLoaded', function() {
+    
+    // Registration buttons
+    const registrationButtons = [
+        document.getElementById('btn-nav'),
+        document.getElementById('btn-hero'),
+        document.getElementById('btn-footer')
+    ];
+    
+    registrationButtons.forEach(button => {
+        if (button) {
+            button.addEventListener('click', openRegistration);
+        }
+    });
+    
+    // Navigation links
+    const navLinks = document.querySelectorAll('.nav__link');
+    
+    navLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            smoothScrollTo(targetId);
+        });
+    });
+    
+    // Scroll effects
+    window.addEventListener('scroll', handleNavScroll);
+    
+    // Scroll animations
+    animateOnScroll();
 });
